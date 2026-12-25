@@ -337,6 +337,6 @@ for a local packaging check.
 | [examples/warmup-tess/](examples/warmup-tess/) | Track 2 CPU + Luna practice exercise; not a scored task. |
 | Other [examples/](examples/), [tools/](tools/), [skills/](skills/) | Existing Track 1 walkthroughs and checking tools; not Track 2 packages. |
 
-The kit is [MIT licensed](LICENSE). The report template preserves the official
+The kit is [MITNC-1.0 licensed](LICENSE). The report template preserves the official
 NeurIPS 2026 formatting and its [CC BY 4.0 attribution](templates/track2-report/LICENSE-ATTRIBUTION.txt).
 Its use does not imply NeurIPS or ML4PS submission, acceptance or endorsement.
